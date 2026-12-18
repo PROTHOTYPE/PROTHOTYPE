@@ -9,8 +9,6 @@
   &nbsp;·&nbsp;
   <a href="https://prothotype-portfolio.vercel.app/lab"><strong>PROTHOTYPE Lab</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/pedrocartneto"><strong>LinkedIn</strong></a>
-  &nbsp;·&nbsp;
   <a href="mailto:pedroteixeiraneto20@gmail.com"><strong>E-mail</strong></a>
 </p>
 
