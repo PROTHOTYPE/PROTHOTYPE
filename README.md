@@ -59,7 +59,7 @@ prothotype/
 
 - **SMEC Touros (`Fev/2024 — Atual`):** Coordenador de Suporte, Manutenção e TI — infraestrutura de +30 escolas, projeto de conectividade municipal (meta 100% online), entrega de laboratórios de informática e capacitação de professores de salas maker em programação básica, eletrônica e manutenção.
 - **UFRN (`2021 — 2026`):** Bacharelado em Ciências e Tecnologia e Engenharia de Computação.
-- **Idiomas:** Português (nativo) · Inglês intermediário (foco em leitura técnica e comunicação escrita).
+- **Idiomas:** Português (nativo) · Inglês intermediário (foco em leitura e comunicação técnica).
 
 ---
 
