@@ -68,7 +68,7 @@ prothotype/
 <p align="center">
   <strong>Vamos construir algo de verdade?</strong><br />
   Achou algum projeto legal, quer trocar uma ideia técnica ou falar sobre uma vaga (Remoto, Híbrido ou Presencial no Brasil)?<br />
-  Fica à vontade pra chamar no <a href="https://www.linkedin.com/in/pedrocartneto">LinkedIn</a> ou mandar um <a href="mailto:pedroteixeiraneto20@gmail.com">e-mail</a>.
+  Fica à vontade pra chamar ou mandar um <a href="mailto:pedroteixeiraneto20@gmail.com">e-mail</a>.
 </p>
 <!--
 **PROTHOTYPE/PROTHOTYPE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
